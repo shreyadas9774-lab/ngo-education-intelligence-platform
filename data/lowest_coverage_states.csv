@@ -1,0 +1,56 @@
+infrastructure,state,coverage_percentage
+computer_coverage,Meghalaya,19.67
+computer_coverage,West Bengal,25.07
+computer_coverage,Bihar,25.18
+computer_coverage,Manipur,38.04
+computer_coverage,Jammu and Kashmir,43.06
+internet_coverage,West Bengal,18.61
+internet_coverage,Meghalaya,26.45
+internet_coverage,Arunachal Pradesh,33.63
+internet_coverage,Manipur,36.63
+internet_coverage,Tripura,41.65
+drinking_water_coverage,Meghalaya,72.69
+drinking_water_coverage,Nagaland,90.15
+drinking_water_coverage,Arunachal Pradesh,92.66
+drinking_water_coverage,Mizoram,94.79
+drinking_water_coverage,Tripura,97.51
+electricity_coverage,Meghalaya,30.68
+electricity_coverage,Manipur,69.91
+electricity_coverage,Arunachal Pradesh,71.85
+electricity_coverage,Ladakh,82.62
+electricity_coverage,Tripura,83.13
+girls_toilet_coverage,Meghalaya,82.08
+girls_toilet_coverage,Manipur,83.45
+girls_toilet_coverage,Delhi,84.97
+girls_toilet_coverage,Mizoram,88.42
+girls_toilet_coverage,Ladakh,89.18
+boys_toilet_coverage,Manipur,85.94
+boys_toilet_coverage,Meghalaya,85.98
+boys_toilet_coverage,Delhi,86.05
+boys_toilet_coverage,Telangana,86.81
+boys_toilet_coverage,Andhra Pradesh,88.23
+handwash_coverage,Meghalaya,42.74
+handwash_coverage,Arunachal Pradesh,54.41
+handwash_coverage,Nagaland,69.82
+handwash_coverage,Mizoram,74.26
+handwash_coverage,Ladakh,77.11
+library_coverage,Manipur,27.99
+library_coverage,Meghalaya,28.54
+library_coverage,Arunachal Pradesh,43.82
+library_coverage,Bihar,66.68
+library_coverage,Jammu and Kashmir,75.11
+medical_checkup_coverage,Bihar,32.65
+medical_checkup_coverage,Nagaland,44.87
+medical_checkup_coverage,Manipur,48.61
+medical_checkup_coverage,Arunachal Pradesh,54.44
+medical_checkup_coverage,Uttar Pradesh,62.24
+ramp_coverage,Arunachal Pradesh,28.18
+ramp_coverage,Meghalaya,32.8
+ramp_coverage,Nagaland,42.15
+ramp_coverage,Manipur,42.63
+ramp_coverage,Mizoram,44.39
+cwsn_toilet_coverage,Meghalaya,3.75
+cwsn_toilet_coverage,Jharkhand,7.06
+cwsn_toilet_coverage,Telangana,7.45
+cwsn_toilet_coverage,Jammu and Kashmir,8.03
+cwsn_toilet_coverage,Nagaland,9.85

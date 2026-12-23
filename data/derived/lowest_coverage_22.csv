@@ -1,0 +1,111 @@
+indicator,label,category,subcategory,state,total_schools,coverage_percentage,schools_without_facility
+computer_facility,Computer Facility,Digital Infrastructure,Computing & Hardware,Meghalaya,14587,19.67,11718
+computer_facility,Computer Facility,Digital Infrastructure,Computing & Hardware,West Bengal,93715,25.07,70223
+computer_facility,Computer Facility,Digital Infrastructure,Computing & Hardware,Bihar,94339,25.18,70589
+computer_facility,Computer Facility,Digital Infrastructure,Computing & Hardware,Manipur,4666,38.04,2891
+computer_facility,Computer Facility,Digital Infrastructure,Computing & Hardware,Jammu and Kashmir,24192,43.06,13775
+functional_computer_pedagogical,Functional Computer (Pedagogical),Digital Infrastructure,Computing & Hardware,Meghalaya,14587,17.5,12035
+functional_computer_pedagogical,Functional Computer (Pedagogical),Digital Infrastructure,Computing & Hardware,Bihar,94339,23.75,71929
+functional_computer_pedagogical,Functional Computer (Pedagogical),Digital Infrastructure,Computing & Hardware,West Bengal,93715,24.24,70994
+functional_computer_pedagogical,Functional Computer (Pedagogical),Digital Infrastructure,Computing & Hardware,Manipur,4666,35.19,3024
+functional_computer_pedagogical,Functional Computer (Pedagogical),Digital Infrastructure,Computing & Hardware,Jammu and Kashmir,24192,36.55,15351
+internet,Internet,Digital Infrastructure,Connectivity,West Bengal,93715,18.61,76274
+internet,Internet,Digital Infrastructure,Connectivity,Meghalaya,14587,26.45,10729
+internet,Internet,Digital Infrastructure,Connectivity,Arunachal Pradesh,3229,33.63,2143
+internet,Internet,Digital Infrastructure,Connectivity,Manipur,4666,36.63,2957
+internet,Internet,Digital Infrastructure,Connectivity,Tripura,4943,41.65,2884
+digital_library,Digital Library,Digital Infrastructure,Digital Learning Resources,Mizoram,3974,0.13,3969
+digital_library,Digital Library,Digital Infrastructure,Digital Learning Resources,West Bengal,93715,0.4,93337
+digital_library,Digital Library,Digital Infrastructure,Digital Learning Resources,Meghalaya,14587,0.71,14484
+digital_library,Digital Library,Digital Infrastructure,Digital Learning Resources,Nagaland,2750,1.24,2716
+digital_library,Digital Library,Digital Infrastructure,Digital Learning Resources,Arunachal Pradesh,3229,1.33,3186
+drinking_water,Drinking Water,"Water, Sanitation and Hygiene",Drinking Water,Meghalaya,14587,72.69,3983
+drinking_water,Drinking Water,"Water, Sanitation and Hygiene",Drinking Water,Nagaland,2750,90.15,271
+drinking_water,Drinking Water,"Water, Sanitation and Hygiene",Drinking Water,Arunachal Pradesh,3229,92.66,237
+drinking_water,Drinking Water,"Water, Sanitation and Hygiene",Drinking Water,Mizoram,3974,94.79,207
+drinking_water,Drinking Water,"Water, Sanitation and Hygiene",Drinking Water,Tripura,4943,97.51,123
+functional_drinking_water,Functional Drinking Water,"Water, Sanitation and Hygiene",Drinking Water,Meghalaya,14587,68.66,4572
+functional_drinking_water,Functional Drinking Water,"Water, Sanitation and Hygiene",Drinking Water,Nagaland,2750,88.33,321
+functional_drinking_water,Functional Drinking Water,"Water, Sanitation and Hygiene",Drinking Water,Arunachal Pradesh,3229,90.8,297
+functional_drinking_water,Functional Drinking Water,"Water, Sanitation and Hygiene",Drinking Water,Mizoram,3974,93.33,265
+functional_drinking_water,Functional Drinking Water,"Water, Sanitation and Hygiene",Drinking Water,Tripura,4943,96.14,191
+girls_toilet,Girls Toilet,"Water, Sanitation and Hygiene",Sanitation,Meghalaya,14587,82.08,2614
+girls_toilet,Girls Toilet,"Water, Sanitation and Hygiene",Sanitation,Manipur,4666,83.45,772
+girls_toilet,Girls Toilet,"Water, Sanitation and Hygiene",Sanitation,Delhi,5556,84.97,835
+girls_toilet,Girls Toilet,"Water, Sanitation and Hygiene",Sanitation,Mizoram,3974,88.42,460
+girls_toilet,Girls Toilet,"Water, Sanitation and Hygiene",Sanitation,Ladakh,961,89.18,104
+functional_girls_toilet,Functional Girls Toilet,"Water, Sanitation and Hygiene",Sanitation,Meghalaya,14587,68.66,4571
+functional_girls_toilet,Functional Girls Toilet,"Water, Sanitation and Hygiene",Sanitation,Arunachal Pradesh,3229,73.58,853
+functional_girls_toilet,Functional Girls Toilet,"Water, Sanitation and Hygiene",Sanitation,Manipur,4666,74.45,1192
+functional_girls_toilet,Functional Girls Toilet,"Water, Sanitation and Hygiene",Sanitation,Tripura,4943,75.26,1223
+functional_girls_toilet,Functional Girls Toilet,"Water, Sanitation and Hygiene",Sanitation,Mizoram,3974,79.06,832
+boys_toilet,Boys Toilet,"Water, Sanitation and Hygiene",Sanitation,Manipur,4666,85.94,656
+boys_toilet,Boys Toilet,"Water, Sanitation and Hygiene",Sanitation,Meghalaya,14587,85.98,2045
+boys_toilet,Boys Toilet,"Water, Sanitation and Hygiene",Sanitation,Delhi,5556,86.05,775
+boys_toilet,Boys Toilet,"Water, Sanitation and Hygiene",Sanitation,Telangana,43154,86.81,5691
+boys_toilet,Boys Toilet,"Water, Sanitation and Hygiene",Sanitation,Andhra Pradesh,61317,88.23,7220
+functional_boys_toilet,Functional Boys Toilet,"Water, Sanitation and Hygiene",Sanitation,Meghalaya,14587,71.62,4140
+functional_boys_toilet,Functional Boys Toilet,"Water, Sanitation and Hygiene",Sanitation,Arunachal Pradesh,3229,73.46,857
+functional_boys_toilet,Functional Boys Toilet,"Water, Sanitation and Hygiene",Sanitation,Tripura,4943,73.7,1300
+functional_boys_toilet,Functional Boys Toilet,"Water, Sanitation and Hygiene",Sanitation,Manipur,4666,75.87,1126
+functional_boys_toilet,Functional Boys Toilet,"Water, Sanitation and Hygiene",Sanitation,Mizoram,3974,79.84,801
+handwash,Handwash,"Water, Sanitation and Hygiene",Hygiene,Meghalaya,14587,42.74,8352
+handwash,Handwash,"Water, Sanitation and Hygiene",Hygiene,Arunachal Pradesh,3229,54.41,1472
+handwash,Handwash,"Water, Sanitation and Hygiene",Hygiene,Nagaland,2750,69.82,830
+handwash,Handwash,"Water, Sanitation and Hygiene",Hygiene,Mizoram,3974,74.26,1023
+handwash,Handwash,"Water, Sanitation and Hygiene",Hygiene,Ladakh,961,77.11,220
+medical_checkup,Medical Checkup,"Water, Sanitation and Hygiene",School Health,Bihar,94339,32.65,63533
+medical_checkup,Medical Checkup,"Water, Sanitation and Hygiene",School Health,Nagaland,2750,44.87,1516
+medical_checkup,Medical Checkup,"Water, Sanitation and Hygiene",School Health,Manipur,4666,48.61,2398
+medical_checkup,Medical Checkup,"Water, Sanitation and Hygiene",School Health,Arunachal Pradesh,3229,54.44,1471
+medical_checkup,Medical Checkup,"Water, Sanitation and Hygiene",School Health,Uttar Pradesh,262358,62.24,99062
+ramp,Ramp,Accessibility and Inclusion,Physical Accessibility,Arunachal Pradesh,3229,28.18,2319
+ramp,Ramp,Accessibility and Inclusion,Physical Accessibility,Meghalaya,14587,32.8,9803
+ramp,Ramp,Accessibility and Inclusion,Physical Accessibility,Nagaland,2750,42.15,1591
+ramp,Ramp,Accessibility and Inclusion,Physical Accessibility,Manipur,4666,42.63,2677
+ramp,Ramp,Accessibility and Inclusion,Physical Accessibility,Mizoram,3974,44.39,2210
+ramp_with_handrails,Ramp with Handrails,Accessibility and Inclusion,Physical Accessibility,Jammu and Kashmir,24192,14.8,20612
+ramp_with_handrails,Ramp with Handrails,Accessibility and Inclusion,Physical Accessibility,Nagaland,2750,19.05,2226
+ramp_with_handrails,Ramp with Handrails,Accessibility and Inclusion,Physical Accessibility,Mizoram,3974,19.38,3204
+ramp_with_handrails,Ramp with Handrails,Accessibility and Inclusion,Physical Accessibility,Arunachal Pradesh,3229,20.13,2579
+ramp_with_handrails,Ramp with Handrails,Accessibility and Inclusion,Physical Accessibility,Ladakh,961,22.37,746
+cwsn_toilet,CWSN Toilet,Accessibility and Inclusion,Inclusive Sanitation,Meghalaya,14587,3.75,14040
+cwsn_toilet,CWSN Toilet,Accessibility and Inclusion,Inclusive Sanitation,Jharkhand,44376,7.06,41244
+cwsn_toilet,CWSN Toilet,Accessibility and Inclusion,Inclusive Sanitation,Telangana,43154,7.45,39938
+cwsn_toilet,CWSN Toilet,Accessibility and Inclusion,Inclusive Sanitation,Jammu and Kashmir,24192,8.03,22249
+cwsn_toilet,CWSN Toilet,Accessibility and Inclusion,Inclusive Sanitation,Nagaland,2750,9.85,2479
+electricity,Electricity,Basic Infrastructure,Power & Utilities,Meghalaya,14587,30.68,10112
+electricity,Electricity,Basic Infrastructure,Power & Utilities,Manipur,4666,69.91,1404
+electricity,Electricity,Basic Infrastructure,Power & Utilities,Arunachal Pradesh,3229,71.85,909
+electricity,Electricity,Basic Infrastructure,Power & Utilities,Ladakh,961,82.62,167
+electricity,Electricity,Basic Infrastructure,Power & Utilities,Tripura,4943,83.13,834
+functional_electricity,Functional Electricity,Basic Infrastructure,Power & Utilities,Meghalaya,14587,28.07,10492
+functional_electricity,Functional Electricity,Basic Infrastructure,Power & Utilities,Arunachal Pradesh,3229,62.34,1216
+functional_electricity,Functional Electricity,Basic Infrastructure,Power & Utilities,Manipur,4666,63.27,1714
+functional_electricity,Functional Electricity,Basic Infrastructure,Power & Utilities,Ladakh,961,76.38,227
+functional_electricity,Functional Electricity,Basic Infrastructure,Power & Utilities,Nagaland,2750,78.18,600
+library_reading_corner,Library / Reading Corner,Basic Infrastructure,Learning Spaces,Manipur,4666,27.99,3360
+library_reading_corner,Library / Reading Corner,Basic Infrastructure,Learning Spaces,Meghalaya,14587,28.54,10424
+library_reading_corner,Library / Reading Corner,Basic Infrastructure,Learning Spaces,Arunachal Pradesh,3229,43.82,1814
+library_reading_corner,Library / Reading Corner,Basic Infrastructure,Learning Spaces,Bihar,94339,66.68,31434
+library_reading_corner,Library / Reading Corner,Basic Infrastructure,Learning Spaces,Jammu and Kashmir,24192,75.11,6021
+playground,Playground,Basic Infrastructure,Sports & Play,Bihar,94339,51.04,46187
+playground,Playground,Basic Infrastructure,Sports & Play,Meghalaya,14587,52.54,6923
+playground,Playground,Basic Infrastructure,Sports & Play,West Bengal,93715,68.71,29324
+playground,Playground,Basic Infrastructure,Sports & Play,Arunachal Pradesh,3229,71.54,919
+playground,Playground,Basic Infrastructure,Sports & Play,Jharkhand,44376,73.17,11907
+solar_panel,Solar Panel,Climate and Sustainability,Renewable Energy,Lakshadweep,36,0.0,36
+solar_panel,Solar Panel,Climate and Sustainability,Renewable Energy,Mizoram,3974,2.47,3876
+solar_panel,Solar Panel,Climate and Sustainability,Renewable Energy,Goa,1479,3.25,1431
+solar_panel,Solar Panel,Climate and Sustainability,Renewable Energy,Andaman and Nicobar Islands,408,3.43,394
+solar_panel,Solar Panel,Climate and Sustainability,Renewable Energy,Meghalaya,14587,4.28,13963
+functional_rainwater_harvesting,Functional Rainwater Harvesting,Climate and Sustainability,Water Conservation,Ladakh,961,0.62,955
+functional_rainwater_harvesting,Functional Rainwater Harvesting,Climate and Sustainability,Water Conservation,Tripura,4943,3.76,4757
+functional_rainwater_harvesting,Functional Rainwater Harvesting,Climate and Sustainability,Water Conservation,West Bengal,93715,4.66,89346
+functional_rainwater_harvesting,Functional Rainwater Harvesting,Climate and Sustainability,Water Conservation,Assam,55283,4.77,52648
+functional_rainwater_harvesting,Functional Rainwater Harvesting,Climate and Sustainability,Water Conservation,Jammu and Kashmir,24192,5.01,22979
+kitchen_garden,Kitchen Garden,Climate and Sustainability,Green Campus & Nutrition,Ladakh,961,15.61,811
+kitchen_garden,Kitchen Garden,Climate and Sustainability,Green Campus & Nutrition,Madhya Pradesh,122120,18.12,99987
+kitchen_garden,Kitchen Garden,Climate and Sustainability,Green Campus & Nutrition,Jammu and Kashmir,24192,20.71,19182
+kitchen_garden,Kitchen Garden,Climate and Sustainability,Green Campus & Nutrition,Bihar,94339,20.84,74683
+kitchen_garden,Kitchen Garden,Climate and Sustainability,Green Campus & Nutrition,West Bengal,93715,21.09,73947

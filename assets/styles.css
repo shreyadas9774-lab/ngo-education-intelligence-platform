@@ -1,0 +1,528 @@
+/* ==========================================================================
+   NGO Education Intelligence Platform — Editorial Dark Design System
+   Palette:
+     Midnight navy canvas:  #151923
+     Sidebar base:          #11141C
+     Warm charcoal surface: #242321
+     Espresso hover/border: #34302C
+     Stronger warm border:  #46403A
+     Muted bronze accent:   #B99570 (sparing emphasis & active markers)
+     Soft teal highlight:   #78BDB0 (positive & healthy states)
+     Warm slate secondary:  #7B8C99
+     Warm amber warning:    #C59A63
+     Muted terracotta red:  #C06C62
+     Warm ivory text:       #E6E0D7
+     Warm stone secondary:  #B7AEA2
+     Warm taupe muted:      #978E82
+   ========================================================================== */
+
+:root {
+    --bg-canvas: #151923;
+    --bg-surface: #242321;
+    --bg-elevated: #34302C;
+    --bg-sidebar: #11141C;
+    --border-subtle: #34302C;
+    --border-strong: #46403A;
+    --border-sidebar: #2B2724;
+    --accent-bronze: #B99570;
+    --accent-teal: #78BDB0;
+    --accent-slate: #7B8C99;
+    --accent-amber: #C59A63;
+    --accent-red: #C06C62;
+    --text-primary: #E6E0D7;
+    --text-secondary: #B7AEA2;
+    --text-muted: #978E82;
+    --tone-teal-text: #78BDB0;
+    --tone-amber-text: #D4AC78;
+    --tone-red-text: #D98A80;
+    --radius-sm: 4px;
+    --radius-md: 6px;
+}
+
+/* Base app shell */
+.stApp {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+header[data-testid="stHeader"] {
+    background-color: var(--bg-canvas);
+    border-bottom: 1px solid var(--border-sidebar);
+}
+
+.block-container {
+    max-width: 1440px;
+    padding-top: 4.1rem;
+    padding-bottom: 2.5rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+/* Typography */
+h1, h2, h3, h4 {
+    color: var(--text-primary) !important;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+}
+
+p, li, label {
+    color: var(--text-secondary);
+}
+
+hr {
+    border-color: var(--border-subtle) !important;
+    margin: 1.25rem 0;
+}
+
+/* Compact institutional sidebar */
+section[data-testid="stSidebar"] {
+    background-color: var(--bg-sidebar);
+    border-right: 1px solid var(--border-sidebar);
+    min-width: 248px;
+}
+
+section[data-testid="stSidebar"] > div:first-child {
+    padding-top: 1.25rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.app-brand {
+    padding-bottom: 1rem;
+    margin-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-sidebar);
+}
+
+.app-brand-eyebrow {
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent-bronze);
+    margin-bottom: 0.25rem;
+}
+
+.app-brand-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    line-height: 1.25;
+}
+
+.app-brand-sub {
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-top: 0.2rem;
+}
+
+.sidebar-section-label {
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin: 0.85rem 0 0.45rem 0;
+}
+
+.sidebar-meta {
+    margin-top: 1rem;
+    padding: 0.75rem 0.85rem;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    font-size: 0.74rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+}
+
+.sidebar-meta strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+/* Clean sidebar radio navigation */
+section[data-testid="stSidebar"] div[role="radiogroup"] {
+    gap: 0.2rem;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    display: flex;
+    align-items: center;
+    padding: 0.48rem 0.7rem;
+    margin: 0;
+    border-radius: var(--radius-sm);
+    border-left: 2px solid transparent;
+    cursor: pointer;
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:has(input:checked) {
+    background-color: var(--bg-surface);
+    border-left: 2px solid var(--accent-bronze);
+    color: var(--text-primary) !important;
+    font-weight: 600;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label > div:first-child {
+    display: none;
+}
+
+/* Compact page header */
+.page-header {
+    padding-bottom: 1rem;
+    margin-bottom: 1.25rem;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.page-eyebrow {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: var(--accent-bronze);
+    margin-bottom: 0.28rem;
+}
+
+.page-title {
+    font-size: 1.55rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.page-subtitle {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    margin-top: 0.35rem;
+    margin-bottom: 0;
+    max-width: 78ch;
+}
+
+/* Keep st.html containers tight with zero stray overflow */
+div[data-testid="stHtml"] {
+    width: 100%;
+    overflow: visible;
+}
+
+/* Section heading */
+.section-header {
+    margin-top: 1.5rem;
+    margin-bottom: 0.7rem;
+}
+
+.section-title {
+    font-size: 1.04rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+    line-height: 1.3;
+}
+
+.section-desc {
+    font-size: 0.81rem;
+    color: var(--text-muted);
+    margin-top: 0.2rem;
+    margin-bottom: 0;
+    line-height: 1.4;
+}
+
+/* KPI grid & flat institutional cards */
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+    gap: 0.9rem;
+    margin: 0.35rem 0 1.25rem 0;
+}
+
+.kpi-grid.kpi-cols-1 {
+    grid-template-columns: 1fr;
+}
+
+.kpi-grid.kpi-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.kpi-grid.kpi-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.kpi-grid.kpi-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.kpi-grid.kpi-cols-5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.kpi-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 108px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-top: 2px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    padding: 0.95rem 1.08rem;
+    box-sizing: border-box;
+}
+
+.kpi-card.accent-teal {
+    border-top-color: var(--accent-teal);
+}
+
+.kpi-card.accent-slate {
+    border-top-color: var(--accent-slate);
+}
+
+.kpi-card.accent-amber {
+    border-top-color: var(--accent-amber);
+}
+
+.kpi-card.accent-red {
+    border-top-color: var(--accent-red);
+}
+
+.kpi-label {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.065em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 0.45rem;
+    line-height: 1.3;
+}
+
+.kpi-value {
+    font-size: 1.48rem;
+    font-weight: 600;
+    line-height: 1.15;
+    color: var(--text-primary);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.015em;
+}
+
+.kpi-value.tone-teal {
+    color: var(--tone-teal-text);
+}
+
+.kpi-value.tone-amber {
+    color: var(--tone-amber-text);
+}
+
+.kpi-value.tone-red {
+    color: var(--tone-red-text);
+}
+
+.kpi-sub {
+    font-size: 0.74rem;
+    color: var(--text-secondary);
+    margin-top: 0.45rem;
+    line-height: 1.35;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Subtle institutional callouts */
+.callout-box {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-left: 3px solid var(--accent-slate);
+    border-radius: var(--radius-sm);
+    padding: 0.75rem 0.95rem;
+    font-size: 0.81rem;
+    line-height: 1.48;
+    color: var(--text-secondary);
+    margin: 0.65rem 0 0.9rem 0;
+}
+
+.callout-box strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.callout-box.tone-teal {
+    border-left-color: var(--accent-teal);
+}
+
+.callout-box.tone-amber {
+    border-left-color: var(--accent-amber);
+}
+
+.callout-box.tone-red {
+    border-left-color: var(--accent-red);
+}
+
+/* Compact panel wrapper for category summary cards */
+.summary-strip {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.8rem;
+    margin: 0.45rem 0 1.3rem 0;
+}
+
+.summary-tile {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 98px;
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 0.85rem 0.95rem;
+    box-sizing: border-box;
+}
+
+.summary-tile-title {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 0.35rem;
+    line-height: 1.28;
+}
+
+.summary-tile-metric {
+    font-size: 1.28rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--text-primary);
+    line-height: 1.15;
+}
+
+.summary-tile-meta {
+    font-size: 0.71rem;
+    color: var(--text-muted);
+    margin-top: 0.3rem;
+    line-height: 1.35;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Form controls */
+div[data-baseweb="select"] > div {
+    background-color: var(--bg-surface) !important;
+    border-color: var(--border-strong) !important;
+    border-radius: var(--radius-sm) !important;
+    color: var(--text-primary) !important;
+}
+
+div[data-baseweb="popover"] ul {
+    background-color: var(--bg-elevated) !important;
+    border: 1px solid var(--border-strong) !important;
+}
+
+span[data-baseweb="tag"] {
+    background-color: var(--bg-elevated) !important;
+    border: 1px solid var(--border-strong) !important;
+    border-radius: var(--radius-sm) !important;
+    color: var(--text-primary) !important;
+}
+
+div[data-testid="stSegmentedControl"] button,
+div[data-baseweb="button-group"] button {
+    font-size: 0.8rem;
+}
+
+/* Buttons & downloads */
+.stDownloadButton button,
+.stButton button {
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.42rem 0.9rem;
+}
+
+.stDownloadButton button:hover,
+.stButton button:hover {
+    background-color: var(--bg-elevated);
+    border-color: var(--accent-bronze);
+    color: var(--text-primary);
+}
+
+/* Dataframes & tables */
+div[data-testid="stDataFrame"] {
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    font-variant-numeric: tabular-nums;
+}
+
+/* Expanders */
+div[data-testid="stExpander"] {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+}
+
+/* Tabs */
+button[data-baseweb="tab"] {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+button[data-baseweb="tab"][aria-selected="true"] {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+/* Subtle institutional footer */
+.footer-bar {
+    margin-top: 2rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--border-subtle);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    letter-spacing: 0.02em;
+}
+
+/* Responsive adjustments for narrower screens */
+@media (max-width: 1180px) {
+    .kpi-grid.kpi-cols-5,
+    .summary-strip {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .kpi-grid.kpi-cols-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        padding-top: 3.75rem;
+    }
+
+    .page-title {
+        font-size: 1.28rem;
+    }
+
+    .kpi-grid,
+    .kpi-grid.kpi-cols-2,
+    .kpi-grid.kpi-cols-3,
+    .kpi-grid.kpi-cols-4,
+    .kpi-grid.kpi-cols-5,
+    .summary-strip {
+        grid-template-columns: 1fr;
+        gap: 0.65rem;
+    }
+
+    .kpi-value {
+        font-size: 1.28rem;
+    }
+}

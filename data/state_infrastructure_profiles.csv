@@ -1,0 +1,37 @@
+state,average_coverage,indicators_below_50,indicators_below_75,weakest_indicator,weakest_coverage
+Meghalaya,44.41,7,9,cwsn_toilet,3.75
+Arunachal Pradesh,56.44,5,8,cwsn_toilet,12.33
+Manipur,56.79,6,7,cwsn_toilet,11.25
+Nagaland,68.68,3,5,cwsn_toilet,9.85
+Jammu and Kashmir,69.29,4,4,cwsn_toilet,8.03
+Mizoram,71.25,2,5,cwsn_toilet,19.78
+West Bengal,72.76,3,4,internet,18.61
+Bihar,72.79,3,4,cwsn_toilet,18.97
+Tripura,72.8,2,4,cwsn_toilet,14.02
+Ladakh,75.17,1,4,cwsn_toilet,27.47
+Rajasthan,76.08,1,5,cwsn_toilet,22.81
+Uttar Pradesh,76.82,2,5,internet,45.92
+Jharkhand,77.87,1,4,cwsn_toilet,7.06
+Madhya Pradesh,78.79,2,4,cwsn_toilet,23.18
+Karnataka,79.88,1,3,cwsn_toilet,19.71
+Telangana,80.57,1,2,cwsn_toilet,7.45
+Sikkim,80.76,2,3,cwsn_toilet,28.67
+Assam,83.53,1,1,cwsn_toilet,25.12
+Goa,83.93,1,3,cwsn_toilet,10.62
+Uttarakhand,84.17,1,2,cwsn_toilet,11.91
+Chhattisgarh,84.45,0,3,cwsn_toilet,59.28
+Andaman and Nicobar Islands,85.27,1,3,cwsn_toilet,29.9
+Himachal Pradesh,86.24,1,2,cwsn_toilet,29.66
+Andhra Pradesh,88.52,1,1,cwsn_toilet,24.31
+Gujarat,89.52,1,1,cwsn_toilet,38.24
+Haryana,89.6,0,1,cwsn_toilet,53.0
+Maharashtra,89.67,0,2,cwsn_toilet,62.51
+Kerala,90.7,1,1,cwsn_toilet,38.57
+Tamil Nadu,90.86,0,1,cwsn_toilet,51.1
+Puducherry,90.96,1,2,cwsn_toilet,41.02
+Punjab,91.45,0,1,cwsn_toilet,57.64
+Odisha,92.38,0,1,cwsn_toilet,72.33
+Lakshadweep,96.72,0,1,cwsn_toilet,66.67
+Delhi,97.06,0,0,girls_toilet,84.97
+Chandigarh,98.2,0,0,cwsn_toilet,89.86
+Dadra and Nagar Haveli and Daman and Diu,98.82,0,0,cwsn_toilet,93.3

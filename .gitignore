@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+.streamlit/secrets.toml
+.streamlit/*.local.toml
+
+# Testing & tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs & temporary files
+*.log
+*.tmp
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local backups (not published)
+backups/
+
+# Legacy Kaggle exploration files (retained locally for reference only)
+data/merged_data.csv
+data/cleaned_data.csv
+src/main.py
+src/data_preparation.py
+src/data_dictionary.py
+
+# Superseded Stage 0 scripts (retained locally; replaced by src/pipeline.py)
+src/infrastructure_analysis.py
+src/state_comparison.py
+src/state_profiles.py
+src/gap_indentification.py

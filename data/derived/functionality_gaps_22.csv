@@ -1,0 +1,217 @@
+state,total_schools,availability_key,functionality_key,category,label,schools_available,schools_functional,non_functional_schools,availability_pct,functionality_pct,gap_pct_points,functional_share_of_available_pct
+Andaman and Nicobar Islands,408,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),346,332,14,84.8,81.37,3.43,95.95
+Andhra Pradesh,61317,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),48833,46909,1924,79.64,76.5,3.14,96.06
+Arunachal Pradesh,3229,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),1539,1357,182,47.66,42.03,5.63,88.17
+Assam,55283,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),43515,36848,6667,78.71,66.65,12.06,84.68
+Bihar,94339,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),23750,22410,1340,25.18,23.75,1.43,94.36
+Chandigarh,207,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),206,206,0,99.52,99.52,0.0,100.0
+Chhattisgarh,56802,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),35610,21685,13925,62.69,38.18,24.51,60.9
+Dadra and Nagar Haveli and Daman and Diu,433,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),421,414,7,97.23,95.61,1.62,98.34
+Delhi,5556,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),5553,5553,0,99.95,99.95,0.0,100.0
+Goa,1479,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),844,824,20,57.07,55.71,1.36,97.63
+Gujarat,53355,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),52203,51252,951,97.84,96.06,1.78,98.18
+Haryana,23494,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),22860,22457,403,97.3,95.59,1.71,98.24
+Himachal Pradesh,17330,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),13496,12505,991,77.88,72.16,5.72,92.66
+Jammu and Kashmir,24192,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),10417,8841,1576,43.06,36.55,6.51,84.87
+Jharkhand,44376,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),33718,19369,14349,75.98,43.65,32.33,57.44
+Karnataka,74859,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),41662,37939,3723,55.65,50.68,4.97,91.06
+Kerala,15757,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),15683,15618,65,99.53,99.12,0.41,99.59
+Ladakh,961,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),579,537,42,60.25,55.88,4.37,92.75
+Lakshadweep,36,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),36,35,1,100.0,97.22,2.78,97.22
+Madhya Pradesh,122120,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),72323,66314,6009,59.22,54.3,4.92,91.69
+Maharashtra,108250,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),89346,82992,6354,82.54,76.67,5.87,92.89
+Manipur,4666,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),1775,1642,133,38.04,35.19,2.85,92.51
+Meghalaya,14587,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),2869,2552,317,19.67,17.5,2.17,88.95
+Mizoram,3974,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),3049,2573,476,76.72,64.75,11.97,84.39
+Nagaland,2750,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),2498,2162,336,90.84,78.62,12.22,86.55
+Odisha,61565,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),47241,43793,3448,76.73,71.13,5.6,92.7
+Puducherry,763,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),759,751,8,99.48,98.43,1.05,98.95
+Punjab,27281,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),27015,26546,469,99.02,97.31,1.71,98.26
+Rajasthan,106302,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),56702,49967,6735,53.34,47.0,6.34,88.12
+Sikkim,1245,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),1166,1118,48,93.65,89.8,3.85,95.88
+Tamil Nadu,57935,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),53676,53080,596,92.65,91.62,1.03,98.89
+Telangana,43154,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),37095,35048,2047,85.96,81.22,4.74,94.48
+Tripura,4943,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),3289,3015,274,66.54,61.0,5.54,91.67
+Uttar Pradesh,262358,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),157798,134462,23336,60.15,51.25,8.9,85.21
+Uttarakhand,22452,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),20504,18857,1647,91.32,83.99,7.33,91.97
+West Bengal,93715,computer_facility,functional_computer_pedagogical,Digital Infrastructure,Functional Computer (Pedagogical),23492,22721,771,25.07,24.24,0.83,96.72
+Andaman and Nicobar Islands,408,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,408,408,0,100.0,100.0,0.0,100.0
+Andhra Pradesh,61317,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,61317,61316,1,100.0,100.0,0.0,100.0
+Arunachal Pradesh,3229,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,2992,2932,60,92.66,90.8,1.86,97.99
+Assam,55283,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,54167,53938,229,97.98,97.57,0.41,99.58
+Bihar,94339,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,94081,93936,145,99.73,99.57,0.16,99.85
+Chandigarh,207,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,207,207,0,100.0,100.0,0.0,100.0
+Chhattisgarh,56802,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,56514,56104,410,99.49,98.77,0.72,99.27
+Dadra and Nagar Haveli and Daman and Diu,433,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,433,433,0,100.0,100.0,0.0,100.0
+Delhi,5556,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,5556,5556,0,100.0,100.0,0.0,100.0
+Goa,1479,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,1479,1479,0,100.0,100.0,0.0,100.0
+Gujarat,53355,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,53328,53292,36,99.95,99.88,0.07,99.93
+Haryana,23494,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,23494,23494,0,100.0,100.0,0.0,100.0
+Himachal Pradesh,17330,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,17330,17330,0,100.0,100.0,0.0,100.0
+Jammu and Kashmir,24192,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,24111,24061,50,99.67,99.46,0.21,99.79
+Jharkhand,44376,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,44038,43857,181,99.24,98.83,0.41,99.59
+Karnataka,74859,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,74798,74780,18,99.92,99.89,0.03,99.98
+Kerala,15757,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,15748,15746,2,99.94,99.93,0.01,99.99
+Ladakh,961,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,949,932,17,98.75,96.98,1.77,98.21
+Lakshadweep,36,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,36,36,0,100.0,100.0,0.0,100.0
+Madhya Pradesh,122120,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,121556,120755,801,99.54,98.88,0.66,99.34
+Maharashtra,108250,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,108033,107835,198,99.8,99.62,0.18,99.82
+Manipur,4666,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,4649,4646,3,99.64,99.57,0.07,99.94
+Meghalaya,14587,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,10604,10015,589,72.69,68.66,4.03,94.45
+Mizoram,3974,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,3767,3709,58,94.79,93.33,1.46,98.46
+Nagaland,2750,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,2479,2429,50,90.15,88.33,1.82,97.98
+Odisha,61565,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,61565,61562,3,100.0,100.0,0.0,100.0
+Puducherry,763,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,763,763,0,100.0,100.0,0.0,100.0
+Punjab,27281,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,27278,27273,5,99.99,99.97,0.02,99.98
+Rajasthan,106302,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,105460,104930,530,99.21,98.71,0.5,99.5
+Sikkim,1245,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,1243,1242,1,99.84,99.76,0.08,99.92
+Tamil Nadu,57935,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,57717,57691,26,99.62,99.58,0.04,99.95
+Telangana,43154,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,42962,42946,16,99.56,99.52,0.04,99.96
+Tripura,4943,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,4820,4752,68,97.51,96.14,1.37,98.59
+Uttar Pradesh,262358,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,261191,260722,469,99.56,99.38,0.18,99.82
+Uttarakhand,22452,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,22321,22233,88,99.42,99.02,0.4,99.61
+West Bengal,93715,drinking_water,functional_drinking_water,"Water, Sanitation and Hygiene",Functional Drinking Water,93638,93628,10,99.92,99.91,0.01,99.99
+Andaman and Nicobar Islands,408,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,408,408,0,100.0,100.0,0.0,100.0
+Andhra Pradesh,61317,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,60305,60089,216,98.35,98.0,0.35,99.64
+Arunachal Pradesh,3229,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,2940,2376,564,91.05,73.58,17.47,80.82
+Assam,55283,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,52679,52065,614,95.29,94.18,1.11,98.83
+Bihar,94339,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,92976,92426,550,98.56,97.97,0.59,99.41
+Chandigarh,207,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,206,206,0,99.52,99.52,0.0,100.0
+Chhattisgarh,56802,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,53268,50316,2952,93.78,88.58,5.2,94.46
+Dadra and Nagar Haveli and Daman and Diu,433,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,431,431,0,99.54,99.54,0.0,100.0
+Delhi,5556,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,4721,4720,1,84.97,84.95,0.02,99.98
+Goa,1479,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,1470,1469,1,99.39,99.32,0.07,99.93
+Gujarat,53355,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,51510,51015,495,96.54,95.61,0.93,99.04
+Haryana,23494,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,23027,23012,15,98.01,97.95,0.06,99.93
+Himachal Pradesh,17330,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,17202,17146,56,99.26,98.94,0.32,99.67
+Jammu and Kashmir,24192,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,22070,20293,1777,91.23,83.88,7.35,91.95
+Jharkhand,44376,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,43478,42324,1154,97.98,95.38,2.6,97.35
+Karnataka,74859,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,73729,73289,440,98.49,97.9,0.59,99.4
+Kerala,15757,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,15662,15645,17,99.4,99.29,0.11,99.89
+Ladakh,961,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,857,831,26,89.18,86.47,2.71,96.97
+Lakshadweep,36,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,36,36,0,100.0,100.0,0.0,100.0
+Madhya Pradesh,122120,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,118048,106996,11052,96.67,87.62,9.05,90.64
+Maharashtra,108250,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,104622,101286,3336,96.65,93.57,3.08,96.81
+Manipur,4666,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,3894,3474,420,83.45,74.45,9.0,89.21
+Meghalaya,14587,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,11973,10016,1957,82.08,68.66,13.42,83.65
+Mizoram,3974,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,3514,3142,372,88.42,79.06,9.36,89.41
+Nagaland,2750,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,2514,2216,298,91.42,80.58,10.84,88.15
+Odisha,61565,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,60867,60331,536,98.87,98.0,0.87,99.12
+Puducherry,763,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,738,738,0,96.72,96.72,0.0,100.0
+Punjab,27281,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,26916,26727,189,98.66,97.97,0.69,99.3
+Rajasthan,106302,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,100920,92729,8191,94.94,87.23,7.71,91.88
+Sikkim,1245,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,1143,1136,7,91.81,91.24,0.57,99.39
+Tamil Nadu,57935,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,54803,54155,648,94.59,93.48,1.11,98.82
+Telangana,43154,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,40654,39454,1200,94.21,91.43,2.78,97.05
+Tripura,4943,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,4468,3720,748,90.39,75.26,15.13,83.26
+Uttar Pradesh,262358,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,254734,245884,8850,97.09,93.72,3.37,96.53
+Uttarakhand,22452,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,21957,20315,1642,97.8,90.48,7.32,92.52
+West Bengal,93715,girls_toilet,functional_girls_toilet,"Water, Sanitation and Hygiene",Functional Girls Toilet,92465,92465,0,98.67,98.67,0.0,100.0
+Andaman and Nicobar Islands,408,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,405,404,1,99.26,99.02,0.24,99.75
+Andhra Pradesh,61317,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,54097,53387,710,88.23,87.07,1.16,98.69
+Arunachal Pradesh,3229,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,2934,2372,562,90.86,73.46,17.4,80.85
+Assam,55283,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,51967,51285,682,94.0,92.77,1.23,98.69
+Bihar,94339,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,91757,91112,645,97.26,96.58,0.68,99.3
+Chandigarh,207,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,204,204,0,98.55,98.55,0.0,100.0
+Chhattisgarh,56802,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,51207,46839,4368,90.15,82.46,7.69,91.47
+Dadra and Nagar Haveli and Daman and Diu,433,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,430,430,0,99.31,99.31,0.0,100.0
+Delhi,5556,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,4781,4781,0,86.05,86.05,0.0,100.0
+Goa,1479,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,1468,1466,2,99.26,99.12,0.14,99.86
+Gujarat,53355,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,50948,50329,619,95.49,94.33,1.16,98.79
+Haryana,23494,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,22494,22486,8,95.74,95.71,0.03,99.96
+Himachal Pradesh,17330,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,17144,17057,87,98.93,98.42,0.51,99.49
+Jammu and Kashmir,24192,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,21495,19424,2071,88.85,80.29,8.56,90.37
+Jharkhand,44376,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,42700,41375,1325,96.22,93.24,2.98,96.9
+Karnataka,74859,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,71273,70504,769,95.21,94.18,1.03,98.92
+Kerala,15757,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,15471,15442,29,98.18,98.0,0.18,99.81
+Ladakh,961,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,887,858,29,92.3,89.28,3.02,96.73
+Lakshadweep,36,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,36,36,0,100.0,100.0,0.0,100.0
+Madhya Pradesh,122120,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,117194,104520,12674,95.97,85.59,10.38,89.19
+Maharashtra,108250,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,102177,98061,4116,94.39,90.59,3.8,95.97
+Manipur,4666,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,4010,3540,470,85.94,75.87,10.07,88.28
+Meghalaya,14587,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,12542,10447,2095,85.98,71.62,14.36,83.3
+Mizoram,3974,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,3583,3173,410,90.16,79.84,10.32,88.56
+Nagaland,2750,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,2546,2218,328,92.58,80.65,11.93,87.12
+Odisha,61565,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,59333,58597,736,96.37,95.18,1.19,98.76
+Puducherry,763,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,728,727,1,95.41,95.28,0.13,99.86
+Punjab,27281,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,26493,26260,233,97.11,96.26,0.85,99.12
+Rajasthan,106302,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,98236,89515,8721,92.41,84.21,8.2,91.12
+Sikkim,1245,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,1228,1220,8,98.63,97.99,0.64,99.35
+Tamil Nadu,57935,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,52535,51644,891,90.68,89.14,1.54,98.3
+Telangana,43154,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,37463,36085,1378,86.81,83.62,3.19,96.32
+Tripura,4943,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,4548,3643,905,92.01,73.7,18.31,80.1
+Uttar Pradesh,262358,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,253739,244986,8753,96.71,93.38,3.33,96.55
+Uttarakhand,22452,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,21594,19717,1877,96.18,87.82,8.36,91.31
+West Bengal,93715,boys_toilet,functional_boys_toilet,"Water, Sanitation and Hygiene",Functional Boys Toilet,90595,90595,0,96.67,96.67,0.0,100.0
+Andaman and Nicobar Islands,408,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,270,156,114,66.18,38.24,27.94,57.78
+Andhra Pradesh,61317,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,54436,36493,17943,88.78,59.52,29.26,67.04
+Arunachal Pradesh,3229,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,910,650,260,28.18,20.13,8.05,71.43
+Assam,55283,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,44194,39269,4925,79.94,71.03,8.91,88.86
+Bihar,94339,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,77546,46519,31027,82.2,49.31,32.89,59.99
+Chandigarh,207,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,197,132,65,95.17,63.77,31.4,67.01
+Chhattisgarh,56802,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,43969,31445,12524,77.41,55.36,22.05,71.52
+Dadra and Nagar Haveli and Daman and Diu,433,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,426,421,5,98.38,97.23,1.15,98.83
+Delhi,5556,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,5512,5365,147,99.21,96.56,2.65,97.33
+Goa,1479,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,966,878,88,65.31,59.36,5.95,90.89
+Gujarat,53355,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,43275,32902,10373,81.11,61.67,19.44,76.03
+Haryana,23494,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,17676,11563,6113,75.24,49.22,26.02,65.42
+Himachal Pradesh,17330,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,14833,13012,1821,85.59,75.08,10.51,87.72
+Jammu and Kashmir,24192,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,10994,3580,7414,45.44,14.8,30.64,32.56
+Jharkhand,44376,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,29823,18119,11704,67.21,40.83,26.38,60.76
+Karnataka,74859,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,57196,47433,9763,76.4,63.36,13.04,82.93
+Kerala,15757,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,13108,10778,2330,83.19,68.4,14.79,82.22
+Ladakh,961,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,588,215,373,61.19,22.37,38.82,36.56
+Lakshadweep,36,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,35,30,5,97.22,83.33,13.89,85.71
+Madhya Pradesh,122120,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,113643,42111,71532,93.06,34.48,58.58,37.06
+Maharashtra,108250,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,101723,88287,13436,93.97,81.56,12.41,86.79
+Manipur,4666,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,1989,1127,862,42.63,24.15,18.48,56.66
+Meghalaya,14587,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,4784,3366,1418,32.8,23.08,9.72,70.36
+Mizoram,3974,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,1764,770,994,44.39,19.38,25.01,43.65
+Nagaland,2750,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,1159,524,635,42.15,19.05,23.1,45.21
+Odisha,61565,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,58645,53353,5292,95.26,86.66,8.6,90.98
+Puducherry,763,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,523,391,132,68.55,51.25,17.3,74.76
+Punjab,27281,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,21844,17142,4702,80.07,62.83,17.24,78.47
+Rajasthan,106302,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,72682,37579,35103,68.37,35.35,33.02,51.7
+Sikkim,1245,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,554,367,187,44.5,29.48,15.02,66.25
+Tamil Nadu,57935,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,53677,49949,3728,92.65,86.22,6.43,93.05
+Telangana,43154,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,33105,20422,12683,76.71,47.32,29.39,61.69
+Tripura,4943,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,3144,1881,1263,63.61,38.05,25.56,59.83
+Uttar Pradesh,262358,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,186796,130461,56335,71.2,49.73,21.47,69.84
+Uttarakhand,22452,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,18354,11926,6428,81.75,53.12,28.63,64.98
+West Bengal,93715,ramp,ramp_with_handrails,Accessibility and Inclusion,Ramp with Handrails,73934,49844,24090,78.89,53.19,25.7,67.42
+Andaman and Nicobar Islands,408,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,383,376,7,93.87,92.16,1.71,98.17
+Andhra Pradesh,61317,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,61196,61103,93,99.8,99.65,0.15,99.85
+Arunachal Pradesh,3229,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,2320,2013,307,71.85,62.34,9.51,86.77
+Assam,55283,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,49566,49092,474,89.66,88.8,0.86,99.04
+Bihar,94339,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,91956,91579,377,97.47,97.07,0.4,99.59
+Chandigarh,207,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,207,207,0,100.0,100.0,0.0,100.0
+Chhattisgarh,56802,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,53768,51657,2111,94.66,90.94,3.72,96.07
+Dadra and Nagar Haveli and Daman and Diu,433,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,433,433,0,100.0,100.0,0.0,100.0
+Delhi,5556,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,5556,5556,0,100.0,100.0,0.0,100.0
+Goa,1479,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,1479,1479,0,100.0,100.0,0.0,100.0
+Gujarat,53355,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,53310,53297,13,99.92,99.89,0.03,99.98
+Haryana,23494,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,23485,23483,2,99.96,99.95,0.01,99.99
+Himachal Pradesh,17330,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,17227,17163,64,99.41,99.04,0.37,99.63
+Jammu and Kashmir,24192,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,22127,21093,1034,91.46,87.19,4.27,95.33
+Jharkhand,44376,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,42415,41115,1300,95.58,92.65,2.93,96.94
+Karnataka,74859,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,74142,73570,572,99.04,98.28,0.76,99.23
+Kerala,15757,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,15739,15717,22,99.89,99.75,0.14,99.86
+Ladakh,961,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,794,734,60,82.62,76.38,6.24,92.44
+Lakshadweep,36,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,36,36,0,100.0,100.0,0.0,100.0
+Madhya Pradesh,122120,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,111320,107204,4116,91.16,87.79,3.37,96.3
+Maharashtra,108250,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,102683,96200,6483,94.86,88.87,5.99,93.69
+Manipur,4666,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,3262,2952,310,69.91,63.27,6.64,90.5
+Meghalaya,14587,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,4475,4095,380,30.68,28.07,2.61,91.51
+Mizoram,3974,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,3483,3193,290,87.64,80.35,7.29,91.67
+Nagaland,2750,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,2347,2150,197,85.35,78.18,7.17,91.61
+Odisha,61565,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,59987,59665,322,97.44,96.91,0.53,99.46
+Puducherry,763,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,763,763,0,100.0,100.0,0.0,100.0
+Punjab,27281,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,27272,27261,11,99.97,99.93,0.04,99.96
+Rajasthan,106302,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,98054,97075,979,92.24,91.32,0.92,99.0
+Sikkim,1245,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,1231,1208,23,98.88,97.03,1.85,98.13
+Tamil Nadu,57935,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,57770,57699,71,99.72,99.59,0.13,99.88
+Telangana,43154,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,41845,41059,786,96.97,95.15,1.82,98.12
+Tripura,4943,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,4109,3952,157,83.13,79.95,3.18,96.18
+Uttar Pradesh,262358,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,229759,225711,4048,87.57,86.03,1.54,98.24
+Uttarakhand,22452,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,21611,21173,438,96.25,94.3,1.95,97.97
+West Bengal,93715,electricity,functional_electricity,Basic Infrastructure,Functional Electricity,91835,90998,837,97.99,97.1,0.89,99.09

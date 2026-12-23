@@ -1,0 +1,23 @@
+key,pct_column,label,category,subcategory,metric_type,is_core_11,paired_availability,core_11_label,core_11_stem,description
+computer_facility,computer_facility_pct,Computer Facility,Digital Infrastructure,Computing & Hardware,availability,True,,Computer,computer,Schools reporting availability of a computer facility.
+functional_computer_pedagogical,functional_computer_pedagogical_pct,Functional Computer (Pedagogical),Digital Infrastructure,Computing & Hardware,functionality,False,computer_facility,,,Schools with functional computers used for pedagogical purposes.
+internet,internet_pct,Internet,Digital Infrastructure,Connectivity,availability,True,,Internet,internet,Schools reporting an internet facility.
+digital_library,digital_library_pct,Digital Library,Digital Infrastructure,Digital Learning Resources,availability,False,,,,Schools reporting a digital library facility.
+drinking_water,drinking_water_pct,Drinking Water,"Water, Sanitation and Hygiene",Drinking Water,availability,True,,Drinking Water,drinking_water,Schools reporting availability of drinking water.
+functional_drinking_water,functional_drinking_water_pct,Functional Drinking Water,"Water, Sanitation and Hygiene",Drinking Water,functionality,False,drinking_water,,,Schools reporting a functional drinking water facility.
+girls_toilet,girls_toilet_pct,Girls Toilet,"Water, Sanitation and Hygiene",Sanitation,availability,True,,Girls Toilet,girls_toilet,Schools reporting availability of a girls' toilet facility.
+functional_girls_toilet,functional_girls_toilet_pct,Functional Girls Toilet,"Water, Sanitation and Hygiene",Sanitation,functionality,False,girls_toilet,,,Schools reporting a functional girls' toilet facility.
+boys_toilet,boys_toilet_pct,Boys Toilet,"Water, Sanitation and Hygiene",Sanitation,availability,True,,Boys Toilet,boys_toilet,Schools reporting availability of a boys' toilet facility.
+functional_boys_toilet,functional_boys_toilet_pct,Functional Boys Toilet,"Water, Sanitation and Hygiene",Sanitation,functionality,False,boys_toilet,,,Schools reporting a functional boys' toilet facility.
+handwash,handwash_pct,Handwash,"Water, Sanitation and Hygiene",Hygiene,availability,True,,Handwash,handwash,Schools reporting a handwash facility.
+medical_checkup,medical_checkup_pct,Medical Checkup,"Water, Sanitation and Hygiene",School Health,service,True,,Medical Checkup,medical_checkup,Schools reporting conduct of medical checkups (School Health service).
+ramp,ramp_pct,Ramp,Accessibility and Inclusion,Physical Accessibility,availability,True,,Ramp,ramp,Schools reporting availability of ramps.
+ramp_with_handrails,ramp_with_handrails_pct,Ramp with Handrails,Accessibility and Inclusion,Physical Accessibility,enhanced_spec,False,ramp,,,Schools reporting ramps equipped with handrails.
+cwsn_toilet,cwsn_toilet_pct,CWSN Toilet,Accessibility and Inclusion,Inclusive Sanitation,availability,True,,CWSN Toilet,cwsn_toilet,Schools reporting toilets accessible for Children With Special Needs (CWSN).
+electricity,electricity_pct,Electricity,Basic Infrastructure,Power & Utilities,availability,True,,Electricity,electricity,Schools reporting electricity availability.
+functional_electricity,functional_electricity_pct,Functional Electricity,Basic Infrastructure,Power & Utilities,functionality,False,electricity,,,Schools reporting functional electricity supply.
+library_reading_corner,library_reading_corner_pct,Library / Reading Corner,Basic Infrastructure,Learning Spaces,availability,True,,Library,library,Schools reporting a library or reading corner.
+playground,playground_pct,Playground,Basic Infrastructure,Sports & Play,availability,False,,,,Schools reporting availability of a playground.
+solar_panel,solar_panel_pct,Solar Panel,Climate and Sustainability,Renewable Energy,availability,False,,,,Schools reporting installed solar panels.
+functional_rainwater_harvesting,functional_rainwater_harvesting_pct,Functional Rainwater Harvesting,Climate and Sustainability,Water Conservation,functionality,False,,,,Schools reporting functional rainwater harvesting. No separate raw availability column is present in the source CSV.
+kitchen_garden,kitchen_garden_pct,Kitchen Garden,Climate and Sustainability,Green Campus & Nutrition,availability,False,,,,Schools reporting a kitchen garden.

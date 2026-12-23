@@ -1,0 +1,23 @@
+key,label,category,subcategory,metric_type,paired_availability,is_core_11,schools_with_facility,schools_without_facility,coverage_percentage
+digital_library,Digital Library,Digital Infrastructure,Digital Learning Resources,availability,,False,101505,1369968,6.9
+solar_panel,Solar Panel,Climate and Sustainability,Renewable Energy,availability,,False,159648,1311825,10.85
+functional_rainwater_harvesting,Functional Rainwater Harvesting,Climate and Sustainability,Water Conservation,functionality,,False,432999,1038474,29.43
+cwsn_toilet,CWSN Toilet,Accessibility and Inclusion,Inclusive Sanitation,availability,,True,523143,948330,35.55
+kitchen_garden,Kitchen Garden,Climate and Sustainability,Green Campus & Nutrition,availability,,False,592198,879275,40.25
+ramp_with_handrails,Ramp with Handrails,Accessibility and Inclusion,Physical Accessibility,enhanced_spec,ramp,False,808460,663013,54.94
+functional_computer_pedagogical,Functional Computer (Pedagogical),Digital Infrastructure,Computing & Hardware,functionality,computer_facility,False,852684,618789,57.95
+internet,Internet,Digital Infrastructure,Connectivity,availability,,True,933987,537486,63.47
+computer_facility,Computer Facility,Digital Infrastructure,Computing & Hardware,availability,,True,951868,519605,64.69
+medical_checkup,Medical Checkup,"Water, Sanitation and Hygiene",School Health,service,,True,1111495,359978,75.54
+ramp,Ramp,Accessibility and Inclusion,Physical Accessibility,availability,,True,1164274,307199,79.12
+playground,Playground,Basic Infrastructure,Sports & Play,availability,,False,1221231,250242,82.99
+library_reading_corner,Library / Reading Corner,Basic Infrastructure,Learning Spaces,availability,,True,1316991,154482,89.5
+functional_boys_toilet,Functional Boys Toilet,"Water, Sanitation and Hygiene",Sanitation,functionality,boys_toilet,False,1334739,136734,90.71
+functional_electricity,Functional Electricity,Basic Infrastructure,Power & Utilities,functionality,electricity,False,1352061,119412,91.88
+functional_girls_toilet,Functional Girls Toilet,"Water, Sanitation and Hygiene",Sanitation,functionality,girls_toilet,False,1372881,98592,93.3
+electricity,Electricity,Basic Infrastructure,Power & Utilities,availability,,True,1377945,93528,93.64
+boys_toilet,Boys Toilet,"Water, Sanitation and Hygiene",Sanitation,availability,,True,1390242,81231,94.48
+handwash,Handwash,"Water, Sanitation and Hygiene",Hygiene,availability,,True,1411644,59829,95.93
+girls_toilet,Girls Toilet,"Water, Sanitation and Hygiene",Sanitation,availability,,True,1421205,50268,96.58
+functional_drinking_water,Functional Drinking Water,"Water, Sanitation and Hygiene",Drinking Water,functionality,drinking_water,False,1456968,14505,99.01
+drinking_water,Drinking Water,"Water, Sanitation and Hygiene",Drinking Water,availability,,True,1461032,10441,99.29
