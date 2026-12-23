@@ -1,6 +1,13 @@
 # NGO Education Intelligence Platform
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ngo-education-intelligence-platform-5pwzuchpwmfksqjdqqtvau.streamlit.app/)
+
 Independent descriptive analytics platform examining school infrastructure coverage, facility functionality, enhanced accessibility specifications, and state-level deficits across India's **36 States and Union Territories** (**1,471,473 schools**) using publicly published **UDISE+ 2024–25** aggregate statistics.
+
+## Live Demo
+
+Launch the interactive dashboard on Streamlit Community Cloud:
+[Open NGO Education Intelligence Platform](https://ngo-education-intelligence-platform-5pwzuchpwmfksqjdqqtvau.streamlit.app/)
 
 > **Disclaimer:** This is an **independent descriptive data analysis project** built for portfolio and educational exploration. It is **not** an official product of, nor endorsed by, the Government of India, the Ministry of Education, or UDISE+.
 
