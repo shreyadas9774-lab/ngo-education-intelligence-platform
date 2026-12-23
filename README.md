@@ -73,10 +73,16 @@ ngo-impact-analyzer/
 
 ## Data Source, Attribution & Usage Terms
 
-- **Source:** Unified District Information System for Education Plus (**UDISE+ 2024–25**), Department of School Education & Literacy, Ministry of Education, Government of India.
+- **Source:** Official **UDISE+ 2024–25** booklet (Unified District Information System for Education Plus), **Table 2.5, pages 35–36**, published by the **Department of School Education & Literacy, Ministry of Education, Government of India**.
 - **Official portal:** [https://udiseplus.gov.in/](https://udiseplus.gov.in/) · Interactive dashboard: [https://dashboard.udiseplus.gov.in/](https://dashboard.udiseplus.gov.in/)
 - **Scope & privacy:** `data/udise_2024_25.csv` contains **aggregate state/UT-level counts** (`36 rows × 46 columns`, `1,471,473` schools, 0 missing values, 0 duplicates). It contains no individual school, teacher, or student personally identifiable information (PII).
-- **Usage terms:** Reuse, attribution, and redistribution of official UDISE+ statistical data remain subject to the terms stated on the official Government of India / UDISE+ portal. Verify applicable terms directly at [https://udiseplus.gov.in/](https://udiseplus.gov.in/) before redistributing derived datasets commercially.
+- **Extraction & verification methodology:** State/UT infrastructure counts were extracted directly from **Table 2.5 (pages 35–36)** of the official UDISE+ 2024–25 booklet, converted into `data/udise_2024_25.csv` alongside paired `*_pct` columns (`count / total_schools × 100`), and audited both manually against the official PDF and automatically via `src/pipeline.py` and `tests/test_data_integrity.py`. Verification confirmed:
+  - All **36** State/UT records matched.
+  - All **22** infrastructure indicator counts matched.
+  - All **22** calculated percentage columns reconciled (within `0.01 pp`).
+  - Zero missing values, zero duplicate State/UT records, and zero numerical discrepancies.
+- **Official report disclaimer (accuracy & legal use):** Consistent with the official UDISE+ 2024–25 report disclaimer, figures are based on school-submitted Data Capture Format (DCF) entries and **should not be construed as a statement of law or used for any legal purposes**. The Ministry of Education assumes no responsibility or liability for errors or omissions in reported indicators; ambiguous entries should be verified with appropriate government authorities.
+- **Usage terms:** This repository does **not** relicense the UDISE+ 2024–25 dataset under MIT, CC-BY, or GODL. Reproduction, attribution, and redistribution of official UDISE+ statistical data remain subject to the terms published by the Ministry of Education / Department of School Education & Literacy on the official portal ([https://udiseplus.gov.in/](https://udiseplus.gov.in/)). Verify applicable terms directly before commercial reuse or further redistribution.
 
 ### Derived Outputs
 
@@ -99,6 +105,7 @@ ngo-impact-analyzer/
 
 - **School-weighted national benchmark:** Calculated as `sum(schools_with_facility) / sum(total_schools) × 100`. Because state sizes range from **36** schools (Lakshadweep) to **262,358** schools (Uttar Pradesh), weighted national coverage can differ substantially from unweighted state averages (for example, Computer Facility: `64.69%` weighted vs. `73.64%` unweighted state mean).
 - **Total Facility Deficits Across Indicators:** Sums missing-facility counts across multiple indicators. It double-counts schools lacking more than one facility and **must not** be interpreted as unique underserved schools.
+- **Availability vs. functionality distinction:** Facilities reported with both raw availability and usable functionality (5 pairs: `computer_facility`, `drinking_water`, `girls_toilet`, `boys_toilet`, `electricity`) are audited separately from raw presence so non-functional or non-pedagogical counts remain visible.
 - **Ramp classification:** `ramp_with_handrails` is an *enhanced accessibility specification* paired with `ramp` availability. The gap (`355,814` schools) is labeled **Ramps Without Handrails / Enhanced Accessibility Gap**, not non-functional ramps.
 - **Standalone rainwater harvesting:** `functional_rainwater_harvesting` has no paired raw availability column in `udise_2024_25.csv`, so no availability-to-functionality gap is computed.
 - **Descriptive scope:** Equal-weight state summary averages are descriptive summaries only — not official education-quality scores or causal indicators of NGO impact.
